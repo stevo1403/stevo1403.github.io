@@ -1,0 +1,7 @@
+steps:
+  - label: ":white_check_mark: Validate GitHub Pages Content"
+    key: validate-pages
+    command: "scripts/ci/buildkite/validate.sh"
+    agents:
+      queue: "do-self-hosted"
+      repo: "stevo1403.github.io"
