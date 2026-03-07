@@ -4,4 +4,3 @@ steps:
     command: "scripts/ci/buildkite/validate.sh"
     agents:
       queue: "do-self-hosted"
-      repo: "stevo1403.github.io"
